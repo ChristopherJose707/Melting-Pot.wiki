@@ -1,4 +1,3 @@
-# Backend
-1. Node.js
-2. Express
-3.
+# Technologies
+1. Frontend: React/Node.js
+2. Backend: MongoDB/Express
