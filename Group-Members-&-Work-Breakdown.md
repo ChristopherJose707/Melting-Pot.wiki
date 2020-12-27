@@ -61,7 +61,7 @@
 * Finish search - CJ
 * Start user messaging - Rizza 
 
-# Day 6-7 (01/02/21)
+# Weekend (01/02/21 - 01/04/21)
 ### Frontend
 * Refine design/style page - All Team Members   
 ### Backend
