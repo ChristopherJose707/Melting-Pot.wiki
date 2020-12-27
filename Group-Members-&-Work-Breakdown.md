@@ -4,7 +4,7 @@
 # Day 0 - (12/27/20)
 * Build skeleton React site 
 * Create github repo and deploy site to heroku  
-* Create sample state and frontend routes (??)
+* Create sample state and plan frontend/backend routes (??)
 * Setup mongo database 
 * Start user auth backend(errors, bootstrapping) 
 
