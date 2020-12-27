@@ -1,4 +1,3 @@
-# Group Members & Work Breakdown
 
 **Christopher Jose, Kevin Park, Rizza Marzo, San Yung**
 
