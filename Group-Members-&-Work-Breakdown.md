@@ -14,7 +14,7 @@
 * Search/Login/Signup Navbar & Recipe upload components/views - Kevin 
 
 ### Backend
-* Finish User model - CJ
+* Finish User backend - CJ
 * Start Recipe CRUD - Rizza 
 
 ### Integration
