@@ -1,0 +1,31 @@
+* `/`
+  * `homepage`
+    * `RecipeShow`
+    * `EventShow`
+    * `RecipesIndexItem`
+* `/login`
+  * `SessionForm`
+* `/signup`
+  * `SignupForm`
+* `/recipes/new`
+  * `RecipeForm`
+* `/recipes/results`
+  * `RecipesIndexItem`
+* `/recipes/:id`
+  * `RecipeShow`
+  * `CommentForm`
+  * `LikeIndex`
+* `/recipes/recipe_id/edit`
+  * `RecipeEdit`
+* `/users/:user_id`
+  * `UserShow`
+    * `RecipesIndexItem`
+    * `EventIndexItem`
+    * `FriendsIndexItem`
+    * `AboutIndexItem`
+* `/events/new`
+  * `EventForm`
+* `/events/:event_id
+  * `EventShow`
+* `/events/:event_id/edit`
+  * `EventEditForm`
