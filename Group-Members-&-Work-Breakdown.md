@@ -59,7 +59,8 @@
 
 ### Backend
 * Finish search - CJ
-* Start user messaging create - Rizza 
+* Friend CRUD - San 
+* Start user messaging create - San 
 
 # Weekend (01/02/21 - 01/04/21)
 ### Frontend
