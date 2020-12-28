@@ -1,12 +1,8 @@
-# What is Melting Pot?
+# Melting Pot
 
-Melting Pot is a cooking application that allows users to share and post recipes with other users. 
+<Live Site Placeholder>
 
-# Our Mission Statement
+## #Background and Overview
+Melting Pot is a social cooking application intended to create a network where users can look up recipes, share recipes, and schedule cooking times with others.  Melting Pot also utilizes search algorithms and API’s to allow the user to search for remaining ingredients needed to make a dish, grocery sales near them, and connects to third-party delivery sites (Instacart, etc.) to allow for a seamless and efficient user experience.   
 
-Our site is meant to be a melting pot of recipes and ideas across people with different cultural backgrounds. 
-
-# Background and Overview
-
-Users will be able to post, like, and comment on recipes they like. Recipes are accessible through a searching algorithm to encourage people to cook at home. If a user hosts an event, it will be hosted via Zoom or in person. 
-
+Melting Pot is primarily built with the MERN stack, a combination of following four technologies: MongoDB, Express, React, and Node.
