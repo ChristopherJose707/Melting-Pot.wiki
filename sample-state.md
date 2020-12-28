@@ -5,7 +5,7 @@
             1: {
                 id: 1,
                 handle: "san",
-                bio: "I am a voracious eater"
+                bio: "I am a voracious eater",
                 photoUrl: "profile.com",
                 friends: [3,5,10,11,32],
                 likedRecipes: [1,6,32,52],
