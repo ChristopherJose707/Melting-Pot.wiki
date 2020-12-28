@@ -6,6 +6,7 @@
 *  `POST /api/signup` - signup
 ### `recipe`
 *  `GET /api/recipes` - show all recipes
+*  `Get /api/recipes/user/:id` - show all recipes of the current user
 *  `GET /api/recipes/:id` - show a recipe
 *  `POST /api/recipes/new` - create recipe
 *  `PATCH /api/recipes/:id` - edit recipe
