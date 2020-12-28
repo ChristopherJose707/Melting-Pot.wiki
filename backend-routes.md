@@ -8,7 +8,7 @@
 *  `GET /api/recipes` - show all recipes
 *  `Get /api/recipes/user/:id` - show all recipes of the current user
 *  `GET /api/recipes/:id` - show a recipe
-*  `POST /api/recipes/new` - create recipe
+*  `POST /api/recipes` - create recipe
 *  `PATCH /api/recipes/:id` - edit recipe
 *  `DELETE /api/recipes/:id` - delete recipe
 ### `event`
