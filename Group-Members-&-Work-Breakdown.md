@@ -59,7 +59,7 @@
 
 ### Backend
 * Finish search - CJ
-* Start user messaging - Rizza 
+* Start user messaging create - Rizza 
 
 # Weekend (01/02/21 - 01/04/21)
 ### Frontend
