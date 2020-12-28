@@ -38,7 +38,7 @@
 * Event form/upload - CJ 
 
 ### Backend 
-* Start event CRUD (integrate with Zoom API?) - Rizza
+* Start event CRUD  - Rizza
 
 # Day 4 - (12/31/20)
 ### Frontend
