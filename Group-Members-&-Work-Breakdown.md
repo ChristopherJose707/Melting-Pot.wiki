@@ -60,7 +60,7 @@
 ### Backend
 * Finish search - CJ
 * Friend CRUD - San 
-* Start user messaging create - San 
+* Start comment create - San 
 
 # Weekend (01/02/21 - 01/04/21)
 ### Frontend
