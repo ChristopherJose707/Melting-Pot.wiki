@@ -11,9 +11,10 @@
 # Day 1 - (12/28/20)
 ### Frontend
 * Sign up/Login components/views  - San
-* Search/Login/Signup Navbar & Recipe upload components/views - Kevin & CJ
+* Search/Login/Signup Navbar & Recipe upload components/views - Kevin 
 
 ### Backend
+* Finish User model - CJ
 * Start Recipe CRUD - Rizza 
 
 ### Integration
