@@ -49,7 +49,7 @@
     },
     session: { isAuthenticated: true/false, currentUser: user },
     errors: {
-        login: ["Incorrect username/password combination"]
+        session: ["Incorrect username/password combination"]
     }
 }
 ```
