@@ -21,7 +21,7 @@
                 story: "good!",
                 ingredients: ["a", "b", "c"],
                 instructions: ["1...", "2...", "3..."],
-                comments: [1, 10, 40, 100],
+                comments: [ObjectId(jflaksjdfalks;djf), ObjectId(jfklasjdflasdkjf)],
                 cookingTime: "1hr",
                 difficulty: "easy",
                 category: "meat",
