@@ -23,8 +23,8 @@
                 instructions: ["1...", "2...", "3..."],
                 comments: [1, 10, 40, 100],
                 cookingTime: "1hr",
-                difficulty: ["easy", "medium", "hard"],
-                category: ["meat", "veggies", "etc."],
+                difficulty: "easy",
+                category: "meat",
                 numLikes: 10,
                 photoUrl: "url.com"
             }
