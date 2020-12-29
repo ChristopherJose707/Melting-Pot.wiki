@@ -47,7 +47,7 @@
         }
 
     },
-    session: { currentUserId: 15 },
+    session: { isAuthenticated: true/false, currentUser: user },
     errors: {
         login: ["Incorrect username/password combination"]
     }
