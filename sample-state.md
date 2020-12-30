@@ -35,7 +35,8 @@
                 hostId: ObjectId(ar;esdjfnmcc,x),
                 location: "location",
                 description: "sdjfowiejfos",
-                date: "12/31/2020"
+                date: "12/31/2020",
+                photoUrl: "url2.com"
             }
         },
         comments: {
