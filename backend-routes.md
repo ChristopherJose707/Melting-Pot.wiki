@@ -21,3 +21,8 @@
 *  `POST /api/comments/new` - create comment
 *  `PATCH /api/comments/edit/:id` - edit comment
 *  `DELETE /api/comments/:id` - remove comment
+### `image`
+*  `POST /api/images/upload` - upload image
+*  `GET /api/images/` - get all images
+*  `DELETE /api/images/:id` - delete comment
+
