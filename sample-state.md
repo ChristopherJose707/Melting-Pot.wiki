@@ -32,7 +32,7 @@
         events: {
             4: {
                 id: 4,
-                hostId: 42,
+                hostId: ObjectId(ar;esdjfnmcc,x),
                 location: "location",
                 description: "sdjfowiejfos",
                 date: "12/31/2020"
