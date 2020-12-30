@@ -36,6 +36,8 @@
                 location: "location",
                 description: "sdjfowiejfos",
                 date: "12/31/2020",
+                startTime: "12:00 am PST",
+                endTime: "3:00am PST",
                 photoUrl: "url2.com"
             }
         },
