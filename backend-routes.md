@@ -24,5 +24,5 @@
 ### `image`
 *  `POST /api/images/upload` - upload image
 *  `GET /api/images/` - get all images
-*  `DELETE /api/images/:id` - delete comment
+*  `DELETE /api/images/:id` - delete image
 
