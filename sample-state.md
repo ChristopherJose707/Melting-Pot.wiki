@@ -41,6 +41,12 @@
                 photoUrl: "url2.com"
             }
         },
+        photos: {
+          1: {
+                _id: 1,
+                fileLink: 'fileURL'
+          }
+        }
         comments: {
             1: {
                 id: 1,
