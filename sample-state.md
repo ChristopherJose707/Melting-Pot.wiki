@@ -6,6 +6,7 @@
                 id: 1,
                 handle: "san",
                 bio: "I am a voracious eater",
+                photoId: 14124,
                 photoUrl: "profile.com",
                 friends: [3,5,10,11,32],
                 likedRecipes: [1,6,32,52],
