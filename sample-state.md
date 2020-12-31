@@ -47,7 +47,7 @@
                 _id: 1,
                 fileLink: 'fileURL'
           }
-        }
+        },
         comments: {
             1: {
                 id: 1,
