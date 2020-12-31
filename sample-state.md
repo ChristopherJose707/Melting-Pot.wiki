@@ -54,8 +54,14 @@
                 authorId: 10,
                 body: "sldjfoeiwjfoiwjef"
             }
+        },
+        likes: {
+            1: {
+                id: 1,
+                likerId: ObjectId(mnc,nfdmcnva),
+                recipeId: ObjectId(uoqifndksjafja)
+            }
         }
-
     },
     session: { isAuthenticated: true/false, currentUser: user },
     errors: {
