@@ -16,8 +16,8 @@
  - Search keywords or partial words
  - Filter by category
 
-# 5. Like, Comment, & Share
+# 5-7. Like, Comment, & Share
  - Only loggedin users can like, comment, and share
 
-# 6. Chat
+# 8. Chat (Bonus)
  - One-to-one user messaging
